@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>For My Annaya ❤️</title>
+
+<link
+    rel="stylesheet"
+    href="style.css">
+
+
+</head>
+
+<body>
+
+<!-- =====================================================
+     FLOATING BACKGROUND
+===================================================== -->
+
+<div id="floating-hearts"></div>
+
+<!-- =====================================================
+     OPENING SCREEN
+===================================================== -->
+
+<div id="opening">
+
+
+<div class="opening-card">
+
+    <div class="opening-character">
+        🧸
+    </div>
+
+    <div class="envelope">
+        💌
+    </div>
+
+    <h1>
+        Hi Annaya ❤️
+    </h1>
+
+    <p>
+        A small thing made by
+    </p>
+
+    <h3>
+        Jerry gadu
+    </h3>
+
+    <p>
+        with lots and lots of love 🫶
+    </p>
+
+    <small>
+        Don't skip anything okay? 👀
+    </small>
+
+    <button
+        class="main-button"
+        onclick="startSurprise()">
+
+        PRESS ENTER ✨
+
+    </button>
+
+</div>
+
+
+</div>
+
+<!-- =====================================================
+     MAIN WEBSITE
+===================================================== -->
+
+<main id="main">
+
+<!-- =====================================================
+     WELCOME
+===================================================== -->
+
+<section class="welcome-section">
+
+
+<div class="section-container">
+
+    <div class="big-emoji">
+        🥹❤️
+    </div>
+
+    <h1>
+        So...
+    </h1>
+
+    <p>
+        You actually clicked it.
+    </p>
+
+    <p>
+        Now you have to stay till the end. 😌
+    </p>
+
+    <button
+        class="main-button"
+        onclick="goToQuestions()">
+
+        Okay... Continue 🫣
+
+    </button>
+
+</div>
+
+
+</section>
+
+<!-- =====================================================
+     QUESTIONS
+===================================================== -->
+
+<section
+    id="questions"
+    class="questions-section">
+
+
+<div class="section-container">
+
+    <div class="section-heading">
+
+        <span>
+            🥹
+        </span>
+
+        <h2>
+            Let's see how well
+            you remember me
+        </h2>
+
+        <p>
+            Some questions only you can answer...
+        </p>
+
+    </div>
+
+
+    <!-- QUESTION CARD -->
+
+    <div class="question-card">
+
+
+        <div
+            id="questionNumber"
+            class="question-number">
+
+            Question 1 of 5
+
+        </div>
+
+
+        <h3
+            id="questionText"
+            class="question-text">
+
+        </h3>
+
+
+        <div
+            id="answers"
+            class="answers">
+
+        </div>
+
+
+        <div
+            id="answerWarning"
+            class="answer-warning">
+
+            💗 Please answer this one before
+            going to the next memory...
+
+            <br>
+
+            Don't ignore me! 🥺
+
+        </div>
+
+
+        <!-- MEMORY REVEAL -->
+
+        <div
+            id="memoryReveal"
+            class="memory-reveal">
+
+
+            <div
+                id="memoryCharacter"
+                class="memory-character">
+
+                🧸
+
+            </div>
+
+
+            <div class="memory-arrival-text">
+
+                Look what I brought for you... 🥹❤️
+
+            </div>
+
+
+            <div class="question-photo-frame">
+
+                <img
+                    id="memoryImage"
+                    src=""
+                    alt="Our memory">
+
+            </div>
+
+
+            <p
+                id="memoryText"
+                class="memory-text">
+
+            </p>
+
+
+            <button
+                id="nextButton"
+                class="next-button"
+                onclick="nextQuestion()">
+
+                Next Memory ❤️
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- =====================================================
+     FEW PIECES OF US
+===================================================== -->
+
+<section
+    id="photos"
+    class="photos-section">
+
+
+<div class="section-container">
+
+    <div class="section-heading">
+
+        <span>
+            📸
+        </span>
+
+        <h2>
+            A Few Pieces of Us
+        </h2>
+
+        <p>
+            Some moments are too precious
+            to stay inside a gallery.
+        </p>
+
+    </div>
+
+
+    <div
+        id="photoTimeline"
+        class="photo-timeline">
+
+    </div>
+
+
+    <button
+        class="main-button"
+        onclick="goToVideos()">
+
+        There is more... 🎬
+
+    </button>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     VIDEOS
+===================================================== -->
+
+<section
+    id="videos"
+    class="videos-section">
+
+<div class="section-container">
+
+    <div class="section-heading">
+
+        <span>
+            🎬
+        </span>
+
+        <h2>
+            Our Little Movie
+        </h2>
+
+        <p>
+            Okay... now watch this. ❤️
+        </p>
+
+    </div>
+
+
+    <div
+        id="videoContainer"
+        class="video-container">
+
+    </div>
+
+
+    <button
+        class="main-button"
+        onclick="goToFinalMessage()">
+
+        One Last Thing... ❤️
+
+    </button>
+
+</div>
+
+
+</section>
+
+<!-- =====================================================
+     FINAL MESSAGE
+===================================================== -->
+
+<section
+    id="final"
+    class="final-section">
+
+<!-- BACKGROUND MEMORY TIMELINE -->
+
+<div
+    id="finalMemoryBackground"
+    class="final-memory-background">
+
+</div>
+
+
+<!-- DARK OVERLAY -->
+
+<div class="final-overlay"></div>
+
+
+<!-- FINAL CONTENT -->
+
+<div class="final-content">
+
+    <div class="final-heart">
+        ❤️
+    </div>
+
+    <h1>
+        One Last Thing...
+    </h1>
+
+
+    <div class="typing-paper">
+
+        <div
+            id="typingMessage"
+            class="typing-message">
+
+        </div>
+
+        <span
+            id="typingCursor"
+            class="typing-cursor">
+
+            |
+
+        </span>
+
+    </div>
+
+
+    <div
+        id="finalSignature"
+        class="final-signature">
+
+        With lots of love,
+
+        <br>
+
+        Your Chelli ❤️
+
+    </div>
+
+
+    <div
+        id="happyRakhi"
+        class="happy-rakhi">
+
+        🪢 ❤️ 🪢
+
+        <br>
+
+        Happy Rakhi, Annaya 🫂❤️
+
+        <small>
+
+            Until the next time I can tie
+            the Rakhi myself...
+
+        </small>
+
+    </div>
+
+</div>
+
+
+</section>
+
+</main>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
